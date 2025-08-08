@@ -1,3 +1,5 @@
+![Bosses Helper Logo](modLogo.png)
+
 **Current Version**: `1.1.3`
 
 ---
