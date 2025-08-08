@@ -1,6 +1,6 @@
-## [Document Layout](boss_helper_functions_layout.md#bosses-helper-lua-helper-functions-layout)
+## [Document Layout](Boss-Lua-Helper-Functions-Layout)
 
-[Find the actual Lua file here](Assets/LuaBossHelper/helper_functions.lua).
+[Find the actual Lua file here](https://github.com/TheDavSmasher/BossesHelper/blob/master/Assets/LuaBossHelper/helper_functions.lua).
 
 ## Entity Adding
 

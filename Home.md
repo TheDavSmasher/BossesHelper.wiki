@@ -10,7 +10,7 @@ This is a helper specifically designed to allow the creation of custom bosses wi
   - [Basic Setup Entries](Boss-Setup#basic-setup-entries)
   - [Custom File Entries](Boss-Setup#custom-file-entries)
   - [Other Entries](Boss-Setup#other-entries)
-- [Lua Helper Functions](Boss-Lua-Helper-Functions-Layout.)
+- [Lua Helper Functions](Boss-Lua-Helper-Functions-Layout)
 - [File Formats](File-Formats)
   - [XML](File-Formats#xml-files)
     - [Hitbox Metadata](File-Formats#hitbox-metadata)
@@ -32,9 +32,9 @@ This is a helper specifically designed to allow the creation of custom bosses wi
 
 ## Lua Helper Functions
 
-Throughout the wiki, there are mentions of helper functions provided to the Lua environment used to run all attacks, events, and setups. It uses all [helper functions pre-existing](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html) from the Lua Cutscenes mod made by Cruor. [Additional helper functions](boss_helper_functions.md) specific to this mod have also been added.
+Throughout the wiki, there are mentions of helper functions provided to the Lua environment used to run all attacks, events, and setups. It uses all [helper functions pre-existing](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html) from the Lua Cutscenes mod made by Cruor. [Additional helper functions](Boss-Lua-Helper-Functions) specific to this mod have also been added.
 
-A [small layout](boss_helper_functions_layout.md) with hyperlinks to each of these functions is also provided.
+A [small layout](Boss-Lua-Helper-Functions-Layout) with hyperlinks to each of these functions is also provided.
 
 ## Disclaimer
 
