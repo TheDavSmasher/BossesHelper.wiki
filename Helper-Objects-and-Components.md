@@ -1,5 +1,7 @@
 This Helper also adds a few Entities and Components for ease of use or just general usage.
 
+## Entities
+
 Two accessible entities are included:
 
 - Attack Actor: A generic Entity that subclasses the Actor class and has movement and collision logic.
@@ -8,6 +10,8 @@ Two accessible entities are included:
   - Can be called from [`getNewBasicAttackActor(params)`](boss_helper_functions.md#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1) helper function with these parameters.
 
 The entities returned by these functions must be manually added onto the scene.
+
+## Components
 
 Four Components are added with this helper for various usages.
 
