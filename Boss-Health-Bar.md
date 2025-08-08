@@ -33,3 +33,7 @@ Based on the different Type placed for the Bar Type via the placements provided,
 ### Shrinking Bar
 
 - Base Color: The color the solid rectangle will use.
+
+## Visibility Trigger
+
+Due to the fact that a Health Bar can be added while not visible, a Trigger, Boss Health Bar Visible Trigger, is provided to change the Visibility of the Boss Health Bar closest to the trigger's Node.
