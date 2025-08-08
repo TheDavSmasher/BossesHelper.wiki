@@ -1,6 +1,8 @@
 Some of the files needed for the bosses require a somewhat specific format, especially in the case of XML files. The specific name of the files is mostly irrelevant as long as you provide the correct paths.
 
-## Hitbox Metadata
+## XML Files
+
+### Hitbox Metadata
 
 This XML file uses the format of the following example:
 
@@ -59,7 +61,7 @@ The Tags for each set of Hitboxes are useful for switching between them with des
 
 If no `Hitboxes` node is provided, the Boss will use a default Hitbox of the dimensions and position of the Boss's Sprite, aligned with the sprite's position. The same applies to `Hurtboxes`. If no `Bouncebox` node is provided, it will use a default Hitbox of the same width as the Boss's Sprite, height of 6, and aligned to the top of the sprite. If no `Target` node is provided, the Boss will use a default Circle of radius 4 and offset 0. If no file is provided, the Boss will use all of the previously mentioned default hitboxes.
 
-## Patterns
+### Patterns
 
 This XML file uses the format of the following example:
 
@@ -209,7 +211,9 @@ The `file` attribute of both `Attack` and `Event` nodes **must not** contain the
 
 This file is mandatory and at least one node must exist within the parent node. Any node inside of this will naturally execute indefinitely, except for Events. No pattern will interrupt itself, unless it's by loop count or the player being in the specified region, of the Event ending. Even when a Pattern is interrupted, it must be restarted manually or go to a different pattern in the player collision logic.
 
-## Attacks
+## Lua Files
+
+### Attacks
 
 Every Lua file inside the Attacks subdirectory should use the following format:
 
@@ -221,7 +225,7 @@ end
 
 An `onBegin()` function must be provided, which holds the code the attack will execute. Given that it's also its own files, any number of local functions can be defined and used within the function. Each file is provided with a reference to the `player`, the Boss's ID under `bossID`, the Boss's `puppet`, and multiple controller delegate functions under `boss`, as well as access to all regular helper functions.
 
-## Events
+### Events
 
 Every Lua file inside the Events subdirectory should use the following format:
 
@@ -237,7 +241,7 @@ end
 
 An `onBegin()` function must be provided, which holds the code the cutscene will execute. Given that it's also its own files, any number of local functions can be defined and used within the function. Each file is provided with a reference to the `player`, the Boss's ID under `bossID`, the Boss's `puppet`, the Event file itself under `cutsceneEntity`, a couple of Delegate functions in `boss`, and access to all regular helper functions. An `onEnd(level, wasSkipped)` function is not required but is recommended for handling cleanup and cutscene skipping logic. These files follow the same rule as the LuaCutscenes helper from Cruor. Events, like Cutscenes, are Skippable by default.
 
-## Functions
+### Functions
 
 This Lua file should follow the following format:
 
