@@ -23,13 +23,13 @@ These entries are all related to the basic appearance of the Boss and its intera
 
 These entries are those that require Lua code files or XML format files, as instructed, for the reasons described after each one. This is where most of the Boss custom logic is held within. All paths provided are relative to your mod's directory. Providing the extension of the file is not required, but including it will not break the mod unless the extension is invalid, but that would break the mod anyway.
 
-To learn how to set up each specific file, check out the [File Formats section](#file-formats) further in this markdown.
+To learn how to set up each specific file, check out the [File Formats page](File-Formats) in the wiki.
 
-- Hitbox Metadata Path: This XML file will hold all data pertaining to the hitboxes and hurboxes the Boss will use. ([Format](#hitbox-metadata))
-- Attacks Path: This path should point to a directory that holds all the Lua files that will be used in Attacks. ([Format](#attacks))
-- Events Path: This path should point to a directory that holds any Lua files that will be used as Cutscenes, or Events. ([Format](#events))
-- Patterns Path: This XML file will hold all the data pertaining to Attack Patterns, which are ordered - or random - sets of calls to the Lua files in Attacks or Events. ([Format](#events))
-- Functions Path: This Lua file is used to define any custom logic the Boss uses, like collision logic, or adding any component or coroutines before the Scene starts. ([Format](#functions))
+- Hitbox Metadata Path: This XML file will hold all data pertaining to the hitboxes and hurboxes the Boss will use. ([Format](File-Formats#hitbox-metadata))
+- Attacks Path: This path should point to a directory that holds all the Lua files that will be used in Attacks. ([Format](File-Formats#attacks))
+- Events Path: This path should point to a directory that holds any Lua files that will be used as Cutscenes, or Events. ([Format](File-Formats#events))
+- Patterns Path: This XML file will hold all the data pertaining to Attack Patterns, which are ordered - or random - sets of calls to the Lua files in Attacks or Events. ([Format](File-Formats#events))
+- Functions Path: This Lua file is used to define any custom logic the Boss uses, like collision logic, or adding any component or coroutines before the Scene starts. ([Format](File-Formats#functions))
 
 ## Other Entries
 
