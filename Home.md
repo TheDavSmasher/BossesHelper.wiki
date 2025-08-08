@@ -10,7 +10,7 @@ This is a helper specifically designed to allow the creation of custom bosses wi
   - [Basic Setup Entries](Boss-Setup#basic-setup-entries)
   - [Custom File Entries](Boss-Setup#custom-file-entries)
   - [Other Entries](Boss-Setup#other-entries)
-- [Lua Helper Functions](Boss-Lua-Helper-Functions-Layout)
+- [Lua Helper Functions](Boss-Lua-Helper-Functions)
 - [File Formats](File-Formats)
   - [XML](File-Formats#xml-files)
     - [Hitbox Metadata](File-Formats#hitbox-metadata)
