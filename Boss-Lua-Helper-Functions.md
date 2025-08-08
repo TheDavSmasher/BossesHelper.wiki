@@ -1,3 +1,5 @@
+This page contains all documentation for all Lua helper functions this mod provides for all attacks, events, and setup files required for a boss.
+
 ## [Document Layout](Boss-Lua-Helper-Functions-Layout)
 
 [Find the actual Lua file here](https://github.com/TheDavSmasher/BossesHelper/blob/master/Assets/LuaBossHelper/helper_functions.lua).
