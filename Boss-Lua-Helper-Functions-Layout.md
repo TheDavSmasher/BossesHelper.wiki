@@ -17,6 +17,8 @@ This page holds hyperlinks to all of the helper functions this mod provides for 
 - [helpers.waitForAttackToEnd ()](Boss-Lua-Helper-Functions#helperswaitforattacktoend-)
 - [helpers.interruptPattern ()](Boss-Lua-Helper-Functions#helpersinterruptpattern-)
 - [helpers.getCurrentPatternID ()](Boss-Lua-Helper-Functions#helpersgetcurrentpatternid-)
+- [helpers.getCurrentPatternName ()](Boss-Lua-Helper-Functions#helpersgetcurrentpatternname-)
+- [helpers.getPatternIndex (name)](Boss-Lua-Helper-Functions#helpersgetpatternindex-name)
 - [helpers.startAttackPattern ([goTo=-1])](Boss-Lua-Helper-Functions#helpersstartattackpattern-goto-1)
 - [helpers.startNextAttackPattern ()](Boss-Lua-Helper-Functions#helpersstartnextattackpattern-)
 - [helpers.forceNextAttackIndex (index)](Boss-Lua-Helper-Functions#helpersforcenextattackindex-index)
@@ -100,6 +102,9 @@ This page holds hyperlinks to all of the helper functions this mod provides for 
 - [helpers.getStoredObjectFromBoss (key)](Boss-Lua-Helper-Functions#helpersgetstoredobjectfromboss-key)
 - [helpers.deleteStoredObjectFromBoss (key)](Boss-Lua-Helper-Functions#helpersdeletestoredobjectfromboss-key)
 - [helpers.doMethodAfterDelay (func, delay)](Boss-Lua-Helper-Functions#helpersdomethodafterdelay-func-delay)
+- [helpers.getEaserByName ([name[, invert]])](Boss-Lua-Helper-Functions#helpersgeteaserbyname-name-invert)
+
+## [Deprecated](Boss-Lua-Helper-Functions#deprecated)
+
 - [helpers.v2L (vector)](Boss-Lua-Helper-Functions#helpersv2l-vector)
 - [helpers.normalize (vector[, length=1])](Boss-Lua-Helper-Functions#helpersnormalize-vector-length1)
-- [helpers.getEaserByName ([name[, invert]])](Boss-Lua-Helper-Functions#helpersgeteaserbyname-name-invert)
