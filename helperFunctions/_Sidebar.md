@@ -1,3 +1,5 @@
+[**Home**](Home)
+
 ## [Entity Adding](Boss-Lua-Helper-Functions#entity-adding)
 
 - [helpers.addEntity (entity)](Boss-Lua-Helper-Functions#helpersaddentity-entity)
