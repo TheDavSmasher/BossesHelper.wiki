@@ -36,8 +36,6 @@ This is a helper specifically designed to allow the creation of custom bosses wi
 
 Throughout the wiki, there are mentions of helper functions provided to the Lua environment used to run all attacks, events, and setups. It uses all [helper functions pre-existing](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html) from the Lua Cutscenes mod made by Cruor. [Additional helper functions](Boss-Lua-Helper-Functions) specific to this mod have also been added.
 
-A [small layout](Boss-Lua-Helper-Functions-Layout) with hyperlinks to each of these functions is also provided.
-
 ## Disclaimer
 
 Currently, I have referenced and used code from Ricky06's Conqueror's Peak, Cruor's LuaCutscenes, and IsaGoodFriend's BadelineFollower, all of which either have their code under license or have explicitly allowed me to do code reference and copying. All other code is original or from Vanilla Celeste.

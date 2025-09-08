@@ -1,5 +1,3 @@
-This page holds hyperlinks to all of the helper functions this mod provides for its Lua environments, predominantly used for attacks, events, and setup files. The specific information for the function can be obtained by going to the actual function as linked.
-
 ## [Entity Adding](Boss-Lua-Helper-Functions#entity-adding)
 
 - [helpers.addEntity (entity)](Boss-Lua-Helper-Functions#helpersaddentity-entity)
