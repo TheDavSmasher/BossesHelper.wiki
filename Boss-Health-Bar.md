@@ -4,10 +4,8 @@ There are three different kind of Health "Bars" provided: a numerical Countdown,
 
 All Health Bar displays share the following entries:
 
-- Health Bar X: The X coordinate the display will be on the screen. This is relative to the camera, and is limited by the game's resoultion.
-- Health Bar Y: The Y coordinate the display will be on the screen. This is relative to the camera, and is limited by the game's resoultion.
-- Health Scale X: The X value that will be applied to the display's scale.
-- Health Scale Y: The Y value that will be applied to the display's scale.
+- Health Bar X/Y: The X/Y coordinate the display will be on the screen. This is relative to the camera, and is limited by the game's resoultion.
+- Health Scale X/Y: The X/Y value that will be applied to the display's scale.
 - Bar Type: The type of the display that the entity will use:
   - Countdown: The health value will be represented as a number displayed on screen.
   - Health Icons: The health display will be represented with sprites provided, one per health point.
