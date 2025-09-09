@@ -9,7 +9,7 @@
 - [**XML**](File-Formats#xml-files)
 - [**Lua**](File-Formats#lua-files)
 
-[**Helper Objects and Components**](Helper-Objects-and-Components)
+[**Helper Entities and Components**](Entities-and-Components)
 
 [**Boss Health Bar**](Boss-Health-Bar)
 
