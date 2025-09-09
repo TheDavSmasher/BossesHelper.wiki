@@ -17,39 +17,55 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ## Entities
 
-### Bosses
+<a name='bosses'></a>All entities under the **Bosses** subcategory.
 
-- Boss Controller
-- Boss Health Bar
+- ### Boss Controller
 
-### Health System
+- ### Boss Health Bar
 
-- Health System Manager
-- Update Safe Blocker
-- Update Safe Unblocker
+---
 
-### Save Point System
+<a name='health-system'></a>All entities under the **Health System** subcategory.
 
-- Player Save Point
-- Auto Save Point Set
+- ### Health System Manager
+
+- ### Update Safe Blocker
+
+- ### Update Safe Unblocker
+
+---
+
+<a name='save-point-system'></a>All entities under the **Save Point System** subcategory.
+
+- ### Player Save Point
+
+- ### Auto Save Point Set
 
 ## Triggers
 
-### Bosses
+<a name='bosses-1'></a>All triggers under the **Bosses** subcategory.
 
-- Boss Health Bar Visible
+- ### Boss Health Bar Visible
 
-### Health System
+---
 
-- Add Health System
-- Enable Health
-- Health System Enabled-Zone
-- Player Health Bar Visible
-- Recover Health
+<a name='health-system-1'></a>All triggers under the **Health System** subcategory.
 
-### Save Point System
+- ### Add Health System
 
-- Save Point Set
+- ### Enable Health
+
+- ### Health System Enabled-Zone
+
+- ### Player Health Bar Visible
+
+- ### Recover Health
+
+---
+
+<a name='save-point-system-1'></a>All triggers under the **Save Point System** subcategory.
+
+- ### Save Point Set
 
 # Lua Accessible
 
@@ -61,12 +77,16 @@ So far, all entities and Components provided to Lua are related to Bosses, so a 
 
 ## Entities
 
-- Attack Entity
-- Attack Actor
+- ### Attack Entity
+
+- ### Attack Actor
 
 ## Components
 
-- Entity Chain
-- Entity Flagger
-- Entity Timer
-- Entity Checker
+- ### Entity Chain
+
+- ### Entity Flagger
+
+- ### Entity Timer
+
+- ### Entity Checker
