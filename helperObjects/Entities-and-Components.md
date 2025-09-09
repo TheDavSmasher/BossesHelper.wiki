@@ -17,23 +17,21 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ### Entities
 
-- Entities
+- Bosses
 
-  - Bosses
+  - Boss Controller
+  - Boss Health Bar
 
-    - Boss Controller
-    - Boss Health Bar
+- Health System
 
-  - Health System
+  - Health System Manager
+  - Update Safe Blocker
+  - Update Safe Unblocker
 
-    - Health System Manager
-    - Update Safe Blocker
-    - Update Safe Unblocker
+- Save Point System
 
-  - Save Point System
-
-    - Player Save Point
-    - Auto Save Point Set
+  - Player Save Point
+  - Auto Save Point Set
 
 ### Triggers
 
