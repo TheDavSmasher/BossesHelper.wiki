@@ -17,7 +17,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ## Entities
 
-<a name='bosses'></a>All entities under the **Bosses** subcategory.
+<a name='loenn-entity-bosses'></a>All entities under the **Bosses** subcategory.
 
 - ### Boss Controller
 
@@ -25,7 +25,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ---
 
-<a name='health-system'></a>All entities under the **Health System** subcategory.
+<a name='loenn-entity-health-system'></a>All entities under the **Health System** subcategory.
 
 - ### Health System Manager
 
@@ -35,7 +35,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ---
 
-<a name='save-point-system'></a>All entities under the **Save Point System** subcategory.
+<a name='loenn-entity-save-point-system'></a>All entities under the **Save Point System** subcategory.
 
 - ### Player Save Point
 
@@ -43,13 +43,13 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ## Triggers
 
-<a name='bosses-1'></a>All triggers under the **Bosses** subcategory.
+<a name='loenn-trigger-bosses'></a>All triggers under the **Bosses** subcategory.
 
 - ### Boss Health Bar Visible
 
 ---
 
-<a name='health-system-1'></a>All triggers under the **Health System** subcategory.
+<a name='loenn-trigger-health-system'></a>All triggers under the **Health System** subcategory.
 
 - ### Add Health System
 
@@ -63,7 +63,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ---
 
-<a name='save-point-system-1'></a>All triggers under the **Save Point System** subcategory.
+<a name='loenn-trigger-save-point-system'></a>All triggers under the **Save Point System** subcategory.
 
 - ### Save Point Set
 
