@@ -11,35 +11,35 @@ All entities can be separated into three subcategories as well, depending on wha
 - **Health System**: Player health, which allows the player to "die" multiple times before respawning.
 - **Save Point System**: System that forces the Player to respawn at a specified point in a map.
 
-## Loenn Placements
+# Loenn Placements
 
 These are entities and triggers that are accessible through the Lönn mapping tool and is the first main way most people will interact with the helper for development. All of these entities and triggers have placement specifications and documentation in this Wiki.
 
-### Entities
+## Entities
 
-#### Bosses
+### Bosses
 
 - Boss Controller
 - Boss Health Bar
 
-#### Health System
+### Health System
 
 - Health System Manager
 - Update Safe Blocker
 - Update Safe Unblocker
 
-#### Save Point System
+### Save Point System
 
 - Player Save Point
 - Auto Save Point Set
 
-### Triggers
+## Triggers
 
-#### Bosses
+### Bosses
 
 - Boss Health Bar Visible
 
-#### Health System
+### Health System
 
 - Add Health System
 - Enable Health
@@ -47,11 +47,11 @@ These are entities and triggers that are accessible through the Lönn mapping to
 - Player Health Bar Visible
 - Recover Health
 
-#### Save Point System
+### Save Point System
 
 - Save Point Set
 
-## Lua Accessible
+# Lua Accessible
 
 These are entities and components that are accessible through Lua scripts and is the second main way most people will interact with the helper for development. Each one also has helper functions to create new ones to use in a Lua script.
 
@@ -59,12 +59,12 @@ All components created with the Lua helper functions must be added manually to t
 
 So far, all entities and Components provided to Lua are related to Bosses, so a distinction between the subcategories won't be listed explicitly.
 
-### Entities
+## Entities
 
 - Attack Entity
 - Attack Actor
 
-### Components
+## Components
 
 - Entity Chain
 - Entity Flagger
