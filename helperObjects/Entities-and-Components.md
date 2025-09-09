@@ -15,31 +15,41 @@ All entities can be separated into three subcategories as well, depending on wha
 
 These are entities and triggers that are accessible through the Lönn mapping tool and is the first main way most people will interact with the helper for development. All of these entities and triggers have placement specifications and documentation in this Wiki.
 
-### Entities
+- Entities
 
-- Bosses
-  - Boss Controller
-  - Boss Health Bar
-- Health System
-  - Health System Manager
-  - Update Safe Blocker
-  - Update Safe Unblocker
-- Save Point System
-  - Player Save Point
-  - Auto Save Point Set
+  - Bosses
 
-### Triggers
+    - Boss Controller
+    - Boss Health Bar
 
-- Bosses
-  - Boss Health Bar Visible
-- Health System
-  - Add Health System
-  - Enable Health
-  - Health System Enabled-Zone
-  - Player Health Bar Visible
-  - Recover Health
-- Save Point System
-  - Save Point Set
+  - Health System
+
+    - Health System Manager
+    - Update Safe Blocker
+    - Update Safe Unblocker
+
+  - Save Point System
+
+    - Player Save Point
+    - Auto Save Point Set
+
+- Triggers
+
+  - Bosses
+
+    - Boss Health Bar Visible
+
+  - Health System
+
+    - Add Health System
+    - Enable Health
+    - Health System Enabled-Zone
+    - Player Health Bar Visible
+    - Recover Health
+
+  - Save Point System
+  
+    - Save Point Set
 
 ## Lua Accessible
 
@@ -49,14 +59,14 @@ All components created with the Lua helper functions must be added manually to t
 
 So far, all entities and Components provided to Lua are related to Bosses, so a distinction between the subcategories won't be listed explicitly.
 
-### Lua Entities
+- Lua Entities
 
-- Attack Entity
-- Attack Actor
+  - Attack Entity
+  - Attack Actor
 
-### Components
+- Components
 
-- Entity Chain
-- Entity Flagger
-- Entity Timer
-- Entity Checker
+  - Entity Chain
+  - Entity Flagger
+  - Entity Timer
+  - Entity Checker
