@@ -15,6 +15,8 @@ All entities can be separated into three subcategories as well, depending on wha
 
 These are entities and triggers that are accessible through the Lönn mapping tool and is the first main way most people will interact with the helper for development. All of these entities and triggers have placement specifications and documentation in this Wiki.
 
+### <a name="loenn-entities"></a>Entities
+
 - Entities
 
   - Bosses
@@ -48,7 +50,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
     - Recover Health
 
   - Save Point System
-  
+
     - Save Point Set
 
 ## Lua Accessible

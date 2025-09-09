@@ -1,8 +1,8 @@
 [**Home**](Home)
 
-## [Loenn Placements](Entities-and-Components.md#loenn-placements)
+## [Loenn Placements](Entities-and-Components#loenn-placements)
 
-### Entities
+### [Entities](Entities-and-Components#loenn-entities)
 
 #### Bosses
 
