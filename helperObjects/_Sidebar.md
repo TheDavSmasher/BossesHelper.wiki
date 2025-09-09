@@ -4,29 +4,29 @@
 
 ### [Entities](Entities-and-Components#entities)
 
-#### Bosses
+#### [Bosses](Entities-and-Components#bosses)
 
 - Boss Controller
 - Boss Health Bar
 
-#### Health System
+#### [Health System](Entities-and-Components#health-system)
 
 - Health System Manager
 - Update Safe Blocker
 - Update Safe Unblocker
 
-#### Save Point System
+#### [Save Point System](Entities-and-Components#save-point-system)
 
 - Player Save Point
 - Auto Save Point Set
 
 ### [Triggers](Entities-and-Components#triggers)
 
-#### Bosses
+#### [Bosses](Entities-and-Components#bosses-1)
 
 - Boss Health Bar Visible
 
-#### Health System
+#### [Health System](Entities-and-Components#health-system-1)
 
 - Add Health System
 - Enable Health
@@ -34,7 +34,7 @@
 - Player Health Bar Visible
 - Recover Health
 
-#### Save Point System
+#### [Save Point System](Entities-and-Components#save-point-system-1)
 
 - Save Point Set
 

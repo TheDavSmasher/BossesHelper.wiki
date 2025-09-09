@@ -17,39 +17,39 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 ### Entities
 
-- Bosses
+#### Bosses
 
-  - Boss Controller
-  - Boss Health Bar
+- Boss Controller
+- Boss Health Bar
 
-- Health System
+#### Health System
 
-  - Health System Manager
-  - Update Safe Blocker
-  - Update Safe Unblocker
+- Health System Manager
+- Update Safe Blocker
+- Update Safe Unblocker
 
-- Save Point System
+#### Save Point System
 
-  - Player Save Point
-  - Auto Save Point Set
+- Player Save Point
+- Auto Save Point Set
 
 ### Triggers
 
-- Bosses
+#### Bosses
 
-  - Boss Health Bar Visible
+- Boss Health Bar Visible
 
-- Health System
+#### Health System
 
-  - Add Health System
-  - Enable Health
-  - Health System Enabled-Zone
-  - Player Health Bar Visible
-  - Recover Health
+- Add Health System
+- Enable Health
+- Health System Enabled-Zone
+- Player Health Bar Visible
+- Recover Health
 
-- Save Point System
+#### Save Point System
 
-  - Save Point Set
+- Save Point Set
 
 ## Lua Accessible
 
