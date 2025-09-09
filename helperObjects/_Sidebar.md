@@ -2,7 +2,7 @@
 
 ## [Loenn Placements](Entities-and-Components#loenn-placements)
 
-### [Entities](Entities-and-Components#loenn-entities)
+### [Entities](Entities-and-Components#entities)
 
 #### Bosses
 
@@ -20,7 +20,7 @@
 - Player Save Point
 - Auto Save Point Set
 
-### Triggers
+### [Triggers](Entities-and-Components#triggers)
 
 #### Bosses
 
@@ -38,14 +38,14 @@
 
 - Save Point Set
 
-## [Lua Accessible](Entities-and-Components.md#lua-accessible)
+## [Lua Accessible](Entities-and-Components#lua-accessible)
 
-### Entities
+### [Entities](Entities-and-Components#entities-1)
 
 - Attack Entity
 - Attack Actor
 
-### Components
+### [Components](Entities-and-Components#components)
 
 - Entity Chain
 - Entity Flagger
