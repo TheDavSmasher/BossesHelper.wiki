@@ -79,14 +79,26 @@ So far, all entities and Components provided to Lua are related to Bosses, so a 
 
 - ### Attack Entity
 
+**Helper Function**: [`getNewBasicAttackEntity()`](boss_helper_functions.md#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+
 - ### Attack Actor
+
+**Helper Function**: [`getNewBasicAttackActor()`](boss_helper_functions.md#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
 
 ## Components
 
 - ### Entity Chain
 
+**Helper Function**: [`getEntityChain()`](boss_helper_functions.md#helpersgetentitychain-entity-startchainedtrue-removefalse)
+
 - ### Entity Flagger
+
+**Helper Function**: [`getEntityFlagger()`](boss_helper_functions.md#helpersgetentityflagger-flag-funchelpersdestroyentity-statetrue-resetflagtrue)
 
 - ### Entity Timer
 
+**Helper Function**: [`getEntityTimer()`](boss_helper_functions.md#helpersgetentitytimer-timer-funchelpersdestroyentity)
+
 - ### Entity Checker
+
+**Helper Function**: [`getEntityChecker()`](boss_helper_functions.md#helpersgetentitychecker-checker-funchelpersdestroyentity-statetrue-removetrue)
