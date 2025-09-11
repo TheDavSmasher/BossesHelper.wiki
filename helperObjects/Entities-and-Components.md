@@ -77,8 +77,8 @@ So far, all entities and Components provided to Lua are related to Bosses, so a 
 
 ## Entities
 
-- Attack Entity
-- Attack Actor
+- [Attack Entity](Attack-Entity-and-Actor#attack-entity)
+- [Attack Actor](Attack-Entity-and-Actor#attack-actor)
 
 ## Components
 
