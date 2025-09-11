@@ -42,8 +42,8 @@
 
 ### [Entities](Entities-and-Components#entities-1)
 
-- [Attack Entity](Entities-and-Components#attack-entity)
-- [Attack Actor](Entities-and-Components#attack-actor)
+- [Attack Entity](Attack-Entity-and-Actor#attack-entity)
+- [Attack Actor](Attack-Entity-and-Actor#attack-actor)
 
 ### [Components](Entities-and-Components#components)
 

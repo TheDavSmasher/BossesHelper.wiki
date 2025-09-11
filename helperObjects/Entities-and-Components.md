@@ -77,13 +77,8 @@ So far, all entities and Components provided to Lua are related to Bosses, so a 
 
 ## Entities
 
-- ### Attack Entity
-
-**Helper Function**: [`getNewBasicAttackEntity()`](boss_helper_functions.md#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
-
-- ### Attack Actor
-
-**Helper Function**: [`getNewBasicAttackActor()`](boss_helper_functions.md#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+- Attack Entity
+- Attack Actor
 
 ## Components
 
