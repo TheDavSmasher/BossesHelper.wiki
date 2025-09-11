@@ -47,7 +47,7 @@
 
 ### [Components](Entities-and-Components#components)
 
-- [Entity Chain](Entities-and-Components#entity-chain)
-- [Entity Flagger](Entities-and-Components#entity-flagger)
-- [Entity Timer](Entities-and-Components#entity-timer)
-- [Entity Checker](Entities-and-Components#entity-checker)
+- [Entity Chain](Entity-and-State-Components#entity-chain)
+- [Entity Flagger](Entity-and-State-Components#entity-flagger)
+- [Entity Timer](Entity-and-State-Components#entity-timer)
+- [Entity Checker](Entity-and-State-Components#entity-checker)

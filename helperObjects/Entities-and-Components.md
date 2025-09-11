@@ -82,18 +82,7 @@ So far, all entities and Components provided to Lua are related to Bosses, so a 
 
 ## Components
 
-- ### Entity Chain
-
-**Helper Function**: [`getEntityChain()`](boss_helper_functions.md#helpersgetentitychain-entity-startchainedtrue-removefalse)
-
-- ### Entity Flagger
-
-**Helper Function**: [`getEntityFlagger()`](boss_helper_functions.md#helpersgetentityflagger-flag-funchelpersdestroyentity-statetrue-resetflagtrue)
-
-- ### Entity Timer
-
-**Helper Function**: [`getEntityTimer()`](boss_helper_functions.md#helpersgetentitytimer-timer-funchelpersdestroyentity)
-
-- ### Entity Checker
-
-**Helper Function**: [`getEntityChecker()`](boss_helper_functions.md#helpersgetentitychecker-checker-funchelpersdestroyentity-statetrue-removetrue)
+- [Entity Chain](Entity-and-State-Components#entity-chain)
+- [Entity Flagger](Entity-and-State-Components#entity-flagger)
+- [Entity Timer](Entity-and-State-Components#entity-timer)
+- [Entity Checker](Entity-and-State-Components#entity-checker)
