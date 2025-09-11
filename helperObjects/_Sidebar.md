@@ -11,9 +11,9 @@
 
 #### [Health System](Entities-and-Components#loenn-entity-health-system)
 
-- [Health System Manager](Entities-and-Components#health-system-manager)
-- [Update Safe Blocker](Entities-and-Components#update-safe-blocker)
-- [Update Safe Unblocker](Entities-and-Components#update-safe-unblocker)
+- [Health System Manager](Player-Health-System)
+- [Update Safe Blocker](Player-Health-System#update-safe-blocker)
+- [Update Safe Unblocker](Player-Health-System#update-safe-unblocker)
 
 #### [Save Point System](Entities-and-Components#loenn-entity-save-point-system)
 
@@ -28,11 +28,11 @@
 
 #### [Health System](Entities-and-Components#loenn-trigger-health-system)
 
-- [Add Health System](Entities-and-Components#add-health-system)
-- [Enable Health](Entities-and-Components#enable-health)
-- [Health System Enabled-Zone](Entities-and-Components#health-system-enabled-zone)
-- [Player Health Bar Visible](Entities-and-Components#player-health-bar-visible)
-- [Recover Health](Entities-and-Components#recover-health)
+- [Add Health System](Player-Health-System#add-health-system-trigger)
+- [Enable Health](Player-Health-System#enable-health-trigger)
+- [Health System Enabled-Zone](Player-Health-System#health-system-enabled-zone-trigger)
+- [Recover Health](Player-Health-System#recover-health-trigger)
+- [Player Health Bar Visible](Player-Health-System#visibility-trigger)
 
 #### [Save Point System](Entities-and-Components#loenn-trigger-save-point-system)
 

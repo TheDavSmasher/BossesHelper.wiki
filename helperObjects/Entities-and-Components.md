@@ -19,19 +19,16 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-entity-bosses'></a>All entities under the **Bosses** subcategory.
 
-- ### Boss Controller
-
+- Boss Controller
 - [Boss Health Bar](Boss-Health-Bar)
 
 ---
 
 <a name='loenn-entity-health-system'></a>All entities under the **Health System** subcategory.
 
-- ### Health System Manager
-
-- ### Update Safe Blocker
-
-- ### Update Safe Unblocker
+- [Health System Manager](Player-Health-System)
+- [Update Safe Blocker](Player-Health-System#update-safe-blocker)
+- [Update Safe Unblocker](Player-Health-System#update-safe-unblocker)
 
 ---
 
@@ -50,15 +47,11 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-trigger-health-system'></a>All triggers under the **Health System** subcategory.
 
-- ### Add Health System
-
-- ### Enable Health
-
-- ### Health System Enabled-Zone
-
-- ### Player Health Bar Visible
-
-- ### Recover Health
+- [Add Health System](Player-Health-System#add-health-system-trigger)
+- [Enable Health](Player-Health-System#enable-health-trigger)
+- [Health System Enabled-Zone](Player-Health-System#health-system-enabled-zone-trigger)
+- [Recover Health](Player-Health-System#recover-health-trigger)
+- [Player Health Bar Visible](Player-Health-System#visibility-trigger)
 
 ---
 
