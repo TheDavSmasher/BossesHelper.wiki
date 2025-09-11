@@ -17,8 +17,8 @@
 
 #### [Save Point System](Entities-and-Components#loenn-entity-save-point-system)
 
-- [Player Save Point](Entities-and-Components#player-save-point)
-- [Auto Save Point Set](Entities-and-Components#auto-save-point-set)
+- [Player Save Point](Global-Save-Point)
+- [Auto Save Point Set](Global-Save-Point#auto-save-point-set)
 
 ### [Triggers](Entities-and-Components#triggers)
 
@@ -36,7 +36,7 @@
 
 #### [Save Point System](Entities-and-Components#loenn-trigger-save-point-system)
 
-- [Save Point Set](Entities-and-Components#save-point-set)
+- [Save Point Set](Global-Save-Point#save-point-set-trigger)
 
 ## [Lua Accessible](Entities-and-Components#lua-accessible)
 

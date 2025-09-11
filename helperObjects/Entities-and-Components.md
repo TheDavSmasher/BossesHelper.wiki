@@ -37,9 +37,8 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-entity-save-point-system'></a>All entities under the **Save Point System** subcategory.
 
-- ### Player Save Point
-
-- ### Auto Save Point Set
+- [Player Save Point](Global-Save-Point)
+- [Auto Save Point Set](Global-Save-Point#auto-save-point-set)
 
 ## Triggers
 
@@ -65,7 +64,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-trigger-save-point-system'></a>All triggers under the **Save Point System** subcategory.
 
-- ### Save Point Set
+- [Save Point Set](Global-Save-Point#save-point-set-trigger)
 
 # Lua Accessible
 
