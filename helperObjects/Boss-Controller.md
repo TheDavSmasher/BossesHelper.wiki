@@ -1,6 +1,8 @@
 The Boss Controller Entity has multiple entries that will enable the Boss to work, as well as a few optional entries. It is important to note that the code for the Boss is separated into two main classes: the Controller and the Puppet. The Controller will run all logic regarding attacks, events, tracking health, and similar. The Puppet handles all hitboxes, collisions, and sprite logic. Due to this, no reference to the Controller is given to the user at any time, and any methods to interact with it are given through delegates or helper functions.
 
-## Basic Setup Entries
+## Loenn Placement
+
+### Main Entries
 
 These entries are all related to the basic appearance of the Boss and its interaction with the game engine, including gravity and the Player.
 
@@ -19,7 +21,7 @@ These entries are all related to the basic appearance of the Boss and its intera
 - Max Fall: This determines the max fall speed of the Boss. The rate the boss reaches this speed is relative to the gravity multiplier. This speed can still be surpassed manually with speed Tweens or direct speed settings during attacks or cutscenes.
 - Base Gravity Multiplier: This will set the Gravity multiplier to the given value. The gravity constant used is 900, the same as the Player.
 
-## Custom File Entries
+### Custom File Entries
 
 These entries are those that require Lua code files or XML format files, as instructed, for the reasons described after each one. This is where most of the Boss custom logic is held within. All paths provided are relative to your mod's directory. Providing the extension of the file is not required, but including it will not break the mod unless the extension is invalid, but that would break the mod anyway.
 
@@ -31,7 +33,7 @@ To learn how to set up each specific file, check out the [File Formats page](Fil
 - Patterns Path: This XML file will hold all the data pertaining to Attack Patterns, which are ordered - or random - sets of calls to the Lua files in Attacks or Events. ([Format](File-Formats#events))
 - Functions Path: This Lua file is used to define any custom logic the Boss uses, like collision logic, or adding any component or coroutines before the Scene starts. ([Format](File-Formats#functions))
 
-## Other Entries
+### Other Entries
 
 These entries are more miscellaneous and not fully necessary for all Bosses but can provide some additional logic to the Boss Fight.
 

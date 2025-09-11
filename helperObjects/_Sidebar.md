@@ -6,7 +6,7 @@
 
 #### [Bosses](Entities-and-Components#loenn-entity-bosses)
 
-- [Boss Controller](Entities-and-Components#boss-controller)
+- [Boss Controller](Boss-Controller)
 - [Boss Health Bar](Boss-Health-Bar)
 
 #### [Health System](Entities-and-Components#loenn-entity-health-system)

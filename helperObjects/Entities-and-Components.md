@@ -19,7 +19,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-entity-bosses'></a>All entities under the **Bosses** subcategory.
 
-- Boss Controller
+- [Boss Controller](Boss-Controller)
 - [Boss Health Bar](Boss-Health-Bar)
 
 ---
