@@ -7,7 +7,7 @@
 #### [Bosses](Entities-and-Components#loenn-entity-bosses)
 
 - [Boss Controller](Entities-and-Components#boss-controller)
-- [Boss Health Bar](Entities-and-Components#boss-health-bar)
+- [Boss Health Bar](Boss-Health-Bar)
 
 #### [Health System](Entities-and-Components#loenn-entity-health-system)
 
@@ -24,7 +24,7 @@
 
 #### [Bosses](Entities-and-Components#loenn-trigger-bosses)
 
-- [Boss Health Bar Visible](Entities-and-Components#boss-health-bar-visible)
+- [Boss Health Bar Visible](Boss-Health-Bar#visibility-trigger)
 
 #### [Health System](Entities-and-Components#loenn-trigger-health-system)
 

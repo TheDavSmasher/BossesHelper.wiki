@@ -21,7 +21,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 - ### Boss Controller
 
-- ### Boss Health Bar
+- [Boss Health Bar](Boss-Health-Bar)
 
 ---
 
@@ -45,7 +45,7 @@ These are entities and triggers that are accessible through the Lönn mapping to
 
 <a name='loenn-trigger-bosses'></a>All triggers under the **Bosses** subcategory.
 
-- ### Boss Health Bar Visible
+- [Boss Health Bar Visible](Boss-Health-Bar#visibility-trigger)
 
 ---
 

@@ -34,4 +34,6 @@ Based on the different Type placed for the Bar Type via the placements provided,
 
 ## Visibility Trigger
 
-Due to the fact that a Health Bar can be added while not visible, a Trigger, Boss Health Bar Visible Trigger, is provided to change the Visibility of the Boss Health Bar closest to the trigger's Node.
+Due to the fact that a Health Bar can be added while not visible, a Trigger, `Boss Health Bar Visible Trigger`, is provided to change the Visibility of the Boss Health Bar closest to the trigger's Node.
+
+It only handles Visibility, and has an option to be a single use trigger.
