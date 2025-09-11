@@ -10,15 +10,15 @@ This class subclasses Entity and provides basic additional functionality.
 
 These entities are mostly useful to hold static disjointed hitboxes.
 
-It contains the following additional public fields and properties:
+It contains the following public fields and properties:
 
 - **Sprite**: The Sprite added to this entity, if any. It's never null.
 
-It also contains the following additional internal functionality, or that are set only once:
+It also contains the following internal functionality, or that are set only once:
 
 - **PlayerCollider**: A collider which collides with the Player, and executes a Lua Function on collision.
 
-It contains the following additional public methods:
+It contains the following public methods:
 
 - **PlayAnim**: Shortcut method to play an animation on `Sprite` or log a Warning if it fails.
 - **SetCollisionActive**: Shortcut method to change the entity's `Collidable` field.
@@ -31,19 +31,19 @@ This class subclasses Actor and provides additional movement and collision logic
 
 These actors are mostly useful to create projectiles or moving hitboxes.
 
-It contains the following additional public fields and properties:
+It contains the following public fields and properties:
 
 - **Speed**: A Vector2, used to move the actor each frame.
 - **SolidCollidable**: A boolean, used to toggle if the actor can collide with solids. To collide with other Entities, use `Collidable`.
 - **Grounded**: A boolean, describing if the actor is currently touching any ground surface and not moving upwards.
 - **GravityMult**: A float, representing the current gravity multiplier, which changes the Speed's Y component each frame. The gravity constant is `900`, just like Player.
 
-It also contains the following additional internal functionality, or that are set only once:
+It also contains the following internal functionality, or that are set only once:
 
 - **Max Fall**: The highest value the Speed's Y component will reach naturally due to gravity.
   - Note: This speed can be surpassed manually through attack code, and this only affects speed if left alone.
 
-It contains the following additional public methods:
+It contains the following public methods:
 
 - **SetSolidCollisionActive**: Shortcut method to change the actor's `SolidCollidable` field.
 - **SetEffectiveGravityMult**: Method to change the actor's `GravityMult` property.
