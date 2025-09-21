@@ -23,7 +23,7 @@ It contains the following public methods:
 - **PlayAnim**: Shortcut method to play an animation on `Sprite` or log a Warning if it fails.
 - **SetCollisionActive**: Shortcut method to change the entity's `Collidable` field.
 
-**Helper Function**: [`getNewBasicAttackEntity()`](Boss-Lua-Helper-Functions#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+**Helper Function**: [`getNewBasicAttackEntity()`](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
 
 ## Attack Actor
 
@@ -48,4 +48,4 @@ It contains the following public methods:
 - **SetSolidCollisionActive**: Shortcut method to change the actor's `SolidCollidable` field.
 - **SetEffectiveGravityMult**: Method to change the actor's `GravityMult` property.
 
-**Helper Function**: [`getNewBasicAttackActor()`](Boss-Lua-Helper-Functions#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+**Helper Function**: [`getNewBasicAttackActor()`](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)

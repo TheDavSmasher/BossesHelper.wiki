@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-[**Lua Helper Functions**](Boss-Lua-Helper-Functions)
+[**Lua Helper Functions**](Bosser-Helper-‐-Lua-Helper-Functions)
 
 [**File Formats**](File-Formats)
 

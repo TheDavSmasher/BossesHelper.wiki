@@ -8,7 +8,7 @@ This is a helper specifically designed to allow the creation of custom bosses wi
 
 ## Lua Helper Functions
 
-Throughout the wiki, there are mentions of helper functions provided to the Lua environment used to run all attacks, events, and setups. It uses all [helper functions pre-existing](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html) from the Lua Cutscenes mod made by Cruor. [Additional helper functions](Boss-Lua-Helper-Functions) specific to this mod have also been added.
+Throughout the wiki, there are mentions of helper functions provided to the Lua environment used to run all attacks, events, and setups. It uses all [helper functions pre-existing](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html) from the Lua Cutscenes mod made by Cruor. [Additional helper functions](Bosser-Helper-‐-Lua-Helper-Functions) specific to this mod have also been added.
 
 ## Disclaimer
 
