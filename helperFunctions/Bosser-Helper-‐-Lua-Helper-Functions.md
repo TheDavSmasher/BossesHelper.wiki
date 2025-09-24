@@ -104,7 +104,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 ---
 
-### helpers.getCurrentPatternID ()
+### helpers.getCurrentPatternIndex ()
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gets the currently set pattern index
 
@@ -372,7 +372,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the motion. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -402,7 +402,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the x speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -432,7 +432,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target y speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the y speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -470,7 +470,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the x speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -496,7 +496,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the x speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -522,7 +522,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target y speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the y speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -552,7 +552,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Easer`) (default `nil`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The easer to apply to the x speed value. If a string is provided, it will call [helpers.getEaserByName](#helpersgeteaserbyname-name-invert). Defaults to nil.  
 
@@ -670,7 +670,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`hitbox` (`Collider`): The created Hitbox Collider
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`hitbox` (`Hitbox`): The created Hitbox Collider
 
 ---
 
@@ -692,7 +692,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`circle` (`Collider`): The created Hitbox Collider
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`circle` (`Circle`): The created Hitbox Collider
 
 ---
 
@@ -758,7 +758,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`checker` (`Component`): The Entity Checker that can be added to any Entity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`checker` (`EntityChecker`): The Entity Checker that can be added to any Entity.
 
 ---
 
@@ -777,7 +777,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`timer` (`Component`): The Entity Timer that can be added to any Entity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`timer` (`EntityTimer`): The Entity Timer that can be added to any Entity.
 
 ---
 
@@ -804,7 +804,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`flagger` (`Component`): The Entity Flagger that can be added to any Entity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`flagger` (`EntityFlagger`): The Entity Flagger that can be added to any Entity.
 
 ---
 
@@ -826,7 +826,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`the` (`Component`): Entity Chain component that can be added to any Entity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`chain` (`EntityChain`): The Entity Chain component that can be added to any Entity.
 
 ---
 
@@ -861,6 +861,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yScale` (`number`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vertical sprite scale. Defaults to 1.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`AttackEntity`)
 
 ---
 
@@ -908,6 +912,10 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vertical sprite scale. Defaults to 1.  
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`AttackActor`)
+
 ---
 
 ## Component Retreival
@@ -923,6 +931,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`prefix` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overrides the global class name prefix.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`components` (`Component[]`): Tracked components of given class.
 
 ---
 
@@ -955,6 +967,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`prefix` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overrides the global class name prefix.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`components` (`Component[]`): All components of given class on scene.
 
 ---
 
@@ -995,6 +1011,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`entityPre` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overrides the global class name prefix for the Entity class.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`components` (`Component[]`): All components of given class on scene attached to the entity type.
 
 ---
 
@@ -1039,6 +1059,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`prefix` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overrides the global class name prefix.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`components` (`Component[]`): All components of given class on scene sored on the entity, if any.
 
 ---
 
@@ -1094,7 +1118,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`number`): The player's health value, or -1 if there's no active Health System
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`): The player's health value, or -1 if there's no active Health System
 
 ---
 
@@ -1182,13 +1206,17 @@ Can be added to any Entity.
 
 ---
 
-### helpers.setEntityDataAttributes (entityData)
+### helpers.setEntityDataAttributes (entityData, attributes)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set a list of attributes to the provided EntityData object's Values dictionary.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`entityData` (`EntityData`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The EntityData to update.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`attributes` (`table<string,any>`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The list of attributes to add.  
 
 ---
 
@@ -1258,7 +1286,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`nil|Easer`): The Easer found or nil if not found.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`nil|Ease.Easer`): The Easer found or nil if not found.
 
 ---
 
