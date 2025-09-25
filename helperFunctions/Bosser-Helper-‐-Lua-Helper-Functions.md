@@ -50,6 +50,10 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The animation to play  
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`IEnumerator`)
+
 ---
 
 ### helpers.seededRandom ()
@@ -1145,6 +1149,10 @@ Can be added to any Entity.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`...` (`function`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Functions that will be called whenever a trigger is activated through dialogue.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`IEnumerator`)
 
 ---
 
