@@ -1,1 +1,11 @@
-I will write more here as I progress this.
+For this tutorial on how to use Bosses Helper to create a boss fight.
+
+This tutorial will follow the making of the Bowser fight from _Super Mario Bros. 3_.
+
+This tutorial will be separated into **Design** and an **Implementation** portions. Design will focus on the decision-making and ideation required to bring a boss to life using this system, whereas implementation focuses more on the code and specific steps required for an idea to work.
+
+The tutorial will separate design and implementation pages, and the design pages will link/reference to the implementations pages that are relevant for a given element referenced, but will include the actual step implementing the design choice.
+
+## Design
+
+## Implementation
