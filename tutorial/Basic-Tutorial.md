@@ -6,6 +6,8 @@ This tutorial will be separated into **Design** and an **Implementation** portio
 
 The tutorial will separate design and implementation pages, and the design pages will link/reference to the implementations pages that are relevant for a given element referenced, but will include the actual step implementing the design choice.
 
+**Disclaimer**: This Tutorial will assume the sprite and potential sfx is already created and structured to just call. This will make the tutorial focus on using them rather than on making sprites for bosses, for example.
+
 ## Design
 
 ## Implementation
