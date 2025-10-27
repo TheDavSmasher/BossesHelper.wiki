@@ -58,11 +58,11 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 ### helpers.seededRandom ()
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get a random number based on the boss's random seed.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get a random float based on the boss's random seed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`next` (`integer`): A seeded-random integer.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`next` (`int`): A seeded-random int.
 
 ---
 
@@ -72,7 +72,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`): The Boss's current health value
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`int`): The Boss's current health value
 
 ---
 
@@ -80,7 +80,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' health value to a new value.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`int`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the health to.  
 
@@ -90,7 +90,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Decrease the Boss' health by the given value
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`int`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The amount of health lost. Defaults to 1.  
 
@@ -114,7 +114,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ID` (`integer`): The current pattern's index, base 0
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`ID` (`int`): The current pattern's index, base 0
 
 ---
 
@@ -138,7 +138,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`integer`): The index of the pattern with the given name, or -1 if not found.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`int`): The index of the pattern with the given name, or -1 if not found.
 
 ---
 
@@ -146,7 +146,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Start a new boss action pattern.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`goTo` (`integer`) (default `-1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`goTo` (`int`) (default `-1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The pattern index to start executing. Defaults to -1, which will start the currently set pattern again.  
 
@@ -163,7 +163,7 @@ This page contains all documentation for all Lua helper functions this mod provi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Force the next attack to be the attack of the given index. Index is based off of position within the Pattern.
 Currently only supported in Random Patterns. The index is always ran past a modulo on the pattern attacks' count to avoid an out-of-bounds issue.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`integer`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`int`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The attack index to select next. Will only take effect once per call.  
 
@@ -171,13 +171,13 @@ Currently only supported in Random Patterns. The index is always ran past a modu
 
 ### helpers.savePhaseChangeToSession (health, index[, startImmediately=true])
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Saves certain values to the Mod's Session so they are stored on Retry and even on Save and Quit. These values will be fetched by the controller automatically when loaded back into the level.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Saves certain values to the Mod's Session so they are stored on Retry and even on Save and Quit. These values will be fetched by the controler automatically when loaded back into the level.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`int`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The health value to save and set back upon reload.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`integer`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index` (`int`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The pattern index the boss should start with upon reload.  
 
@@ -204,7 +204,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the gravity multiplier to the given value. Gravity constant is 900.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`mult` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`mult` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to apply to the Gravity constant which the Boss will use.  
 
@@ -214,7 +214,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss's horizontal ground friction deceleration rate.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`friction` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`friction` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The deceleration rate to set.  
 
@@ -224,7 +224,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss's horizontal air friction deceleration rate.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`friction` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`friction` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The deceleration rate to set.  
 
@@ -234,7 +234,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' x speed to the given value
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed x component to.  
 
@@ -244,7 +244,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' y speed to the given value
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed y component to.  
 
@@ -254,11 +254,11 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' speed to the given values
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed x component to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed y component to.  
 
@@ -268,17 +268,17 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' x speed to the given value, kept constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed x component to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the value for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -286,17 +286,17 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' y speed to the given value, kept constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed y component to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the value for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -304,21 +304,21 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' speed to the given values, kept constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed x component to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value to set the Boss' speed y component to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the values for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -326,13 +326,13 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keep the Boss' current x speed constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the value for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -340,13 +340,13 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keep the Boss' current y speed constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the value for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -354,17 +354,17 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keep the Boss' current speed constant during the given time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to hold the values for.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
-### helpers.positionTween (target, time[, easer=nil[, invert=false]])
+### helpers.positionTween (target, time[, treatNaive[, stopOnCollide[, easer=nil[, invert=false]]]])
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Position Tween, which will slowly move the Boss to the target.
 
@@ -372,9 +372,17 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vector2 target position the Boss will move towards.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`treatNaive` (`bool`) (optional)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Whether to ignore collisions when moving.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`stopOnCollide` (`bool`) (optional)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Whether to stop the Tween on a collision.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`easer` (`string|Ease.Easer`) (default `nil`)  
 
@@ -386,7 +394,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -394,15 +402,15 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss' x speed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`start` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`start` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The initial value of the Tween, which the Boss' speed x component will set to at the start.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed x component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
@@ -416,7 +424,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -424,15 +432,15 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss' y speed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`start` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`start` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The initial value of the Tween, which the Boss' speed y component will set to at the start.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed y component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target y speed.  
 
@@ -446,7 +454,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -454,23 +462,23 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss' speed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xStart` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xStart` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The initial value of the Tween, which the Boss' speed x component will set to at the start.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xTarget` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xTarget` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed x component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yStart` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yStart` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The initial value of the Tween, which the Boss' speed y component will set to at the start.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yTarget` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yTarget` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed y component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
@@ -484,7 +492,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -492,11 +500,11 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss' x speed from its current x speed value.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed x component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
@@ -510,7 +518,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -518,11 +526,11 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss' x speed from its current y speed value.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`target` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed y component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target y speed.  
 
@@ -536,7 +544,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -544,15 +552,15 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Tween for the Boss'  speed from its current x speed value.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xTarget` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xTarget` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed x component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yTarget` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yTarget` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The value the Boss' speed y component will slowly change to.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time the Boss will take to reach the target x speed.  
 
@@ -566,7 +574,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`): The time given from the Tween
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`): The time given from the Tween
 
 ---
 
@@ -600,7 +608,7 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set the Boss' hit cooldown to the given value
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`value` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The timer to set the cooldown to  
 
@@ -623,6 +631,16 @@ This function also Works in Cutscene files
 ---
 
 ### helpers.changeHurtboxTo (tag)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Change the Boss' hurtboxes to those stored under the given tag.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`tag` (`string`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The hurtbox group tag to use.  
+
+---
+
+### helpers.changeKillColliderTo (tag)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Change the Boss' hurtboxes to those stored under the given tag.
 
@@ -656,19 +674,19 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Rectangular Hitbox Collider
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The width of the collider.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The height of the collider.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The x offset of the hitbox. Defaults to 0.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The y offest of the Hitbox. Defaults to 0.  
 
@@ -682,15 +700,15 @@ This function also Works in Cutscene files
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create a new Circle Collider
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`radius` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`radius` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The radius of the collider.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`x` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The x offset of the hitbox. Defaults to 0.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`y` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The y offest of the Hitbox. Defaults to 0.  
 
@@ -726,27 +744,13 @@ This function also Works in Cutscene files
 
 ---
 
-### helpers.addConstantBackgroundCoroutine (func, ...)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add a function that will run in the background.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`fun(...)`)  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function that will run in the background. Will run to completion or loop as defined.  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`...` (`any`)  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parameters to pass to the wrapped function, if any  
-
----
-
 ### helpers.getEntityChecker (checker[, func=helpers.destroyEntity[, state=true[, remove=true]]])
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns an EntityChecker Component that will execute the second passed function when the first function's return value matches the state required.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`checker` (`fun()`)  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function that will be called every frame to test its value.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: bool The function that will be called every frame to test its value.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`fun(entity: Entity)`) (default `helpers.destroyEntity`)  
 
@@ -771,7 +775,7 @@ This function also Works in Cutscene files
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns an EntityTimer Component that will execute the passed function when the timer ends.
 Can be added to any Entity.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`timer` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`timer` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The amount of time that must pass for the timer to execute.  
 
@@ -834,7 +838,77 @@ Can be added to any Entity.
 
 ---
 
-### helpers.getNewBasicAttackEntity (position, hitboxes, spriteName[, startCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]])
+### helpers.funcToIEnumerator (func)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Take the function and create an IEnumerator that can execute it.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`function`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`IEnumerator`)
+
+---
+
+### helpers.getLuaCoroutine (func)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Take the function and create a Coroutine Component that will run it.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`function`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function to create a coroutine of.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`Coroutine`): The Coroutine Component
+
+---
+
+### helpers.getEntityCollider (entityType, func[, collider])
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creates a new EntityCollider component.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`entityType` (`Entity|string|Type`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The type of Entity this component will try to collide with.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`fun(entity: Entity)`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function to call on collision.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`collider` (`Collider`) (optional)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The collider to use. nil if it should use the entity the component is added to's collider.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`EntityCollider`): The new EntityCollider component.
+
+---
+
+### helpers.getEntityColliderByComponent (entityType, func[, collider])
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creates a new EntityColliderByComponent component.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`entityType` (`Component|string|Type`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The type of Component this component will try to collide with.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`fun(entity: Component)`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function to call on collision.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`collider` (`Collider`) (optional)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The collider to use. nil if it should use the entity the component is added to's collider.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`EntityColliderByComponent`): The new EntityColliderByComponent component.
+
+---
+
+### helpers.getNewBasicAttackEntity (position, hitboxes[, spriteName[, startCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]])
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create and return a basic entity to use in attacks.
 
@@ -846,7 +920,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The collider the entity will use.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`spriteName` (`string`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`spriteName` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The sprite the entity will use.  
 
@@ -858,11 +932,11 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function that will be called when the entity "self" collides with the Player. Defaults to killing the Player.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xScale` (`number`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xScale` (`float`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The horizontal sprite scale. Defaults to 1.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yScale` (`number`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yScale` (`float`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vertical sprite scale. Defaults to 1.  
 
@@ -872,7 +946,7 @@ Can be added to any Entity.
 
 ---
 
-### helpers.getNewBasicAttackActor (position, hitboxes, spriteName[, gravMult=1[, maxFall=90[, startCollidable=true[, startSolidCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]]]])
+### helpers.getNewBasicAttackActor (position, hitboxes[, spriteName[, gravMult=1[, maxFall=90[, startCollidable=true[, startSolidCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]]]]])
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create and return a basic entity to use in attacks.
 
@@ -884,15 +958,15 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The collider the entity will use.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`spriteName` (`string`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`spriteName` (`string`) (optional)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The sprite the entity will use.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`gravMult` (`number`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`gravMult` (`float`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The multiplier to the Gravity constant the Actor should use. Defaults to 1.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`maxFall` (`number`) (default `90`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`maxFall` (`float`) (default `90`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The fastest the Boss will fall naturally due to gravity. Defaults to 90.  
 
@@ -908,17 +982,31 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function that will be called when the entity "self" collides with the Player. Defaults to killing the Player.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xScale` (`number`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`xScale` (`float`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The horizontal sprite scale. Defaults to 1.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yScale` (`number`) (default `1`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`yScale` (`float`) (default `1`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vertical sprite scale. Defaults to 1.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`AttackActor`)
+
+---
+
+### helpers.addConstantBackgroundCoroutine (func, ...)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add a function that will run in the background.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`fun(...)`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function that will run in the background. Will run to completion or loop as defined.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`...` (`any`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parameters to pass to the wrapped function, if any  
 
 ---
 
@@ -1122,7 +1210,7 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`integer`): The player's health value, or -1 if there's no active Health System
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`health` (`int`): The player's health value, or -1 if there's no active Health System
 
 ---
 
@@ -1130,9 +1218,47 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gives additional time where the player is invincible to taking damage.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`time` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time to add to the invincible timer.  
+
+---
+
+## Delegates
+
+### helpers.funcToEaser (func)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Transform a Ease.Easer function into its C# counterpart.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`L_Ease.Easer`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`Ease.Easer`)
+
+---
+
+### helpers.funcToCollision (func)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Transform a Ease.Easer function into its C# counterpart.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`L_Collision`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`Collision`)
+
+---
+
+### helpers.funcToDashCollision (func)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Transform a Ease.Easer function into its C# counterpart.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` (`L_DashCollision`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(`DashCollision`)
 
 ---
 
@@ -1188,6 +1314,24 @@ Can be added to any Entity.
 
 ---
 
+### helpers.normalize (vector[, length=1])
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Normalizes the vector provided to the given length or 1.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`vector` (`Vector2`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vector to normalize  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`length` (`float`) (default `1`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The new length of the vector or 1  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`normal` (`Vector2`): The normalized vector2
+
+---
+
 ### helpers.getNewEntityData (position[, width=0[, height=0[, id=1000]]])
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get a new EntityData object
@@ -1196,15 +1340,15 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vector2 position the entityData will hold.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The width the EntityData will hold. Defaults to 0.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` (`number`) (default `0`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` (`float`) (default `0`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The height the EntityData will hold. Defaults to 0.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`id` (`integer`) (default `1000`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`id` (`int`) (default `1000`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The id the EntityData will hold. Defaults to 1000.  
 
@@ -1274,9 +1418,19 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function to execute. Takes no parameters.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`delay` (`number`)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`delay` (`float`)  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The time in seconds the function will be called after.  
+
+---
+
+### helpers.waitWhile (predicate)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wait While the given predicate is true.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`predicate` (`fun()`)  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: bool The predicate to evaluate each frame.  
 
 ---
 
@@ -1310,24 +1464,6 @@ Can be added to any Entity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`length` (`number`): The length of the vector2
-
----
-
-### helpers.normalize (vector[, length=1])
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Normalizes the vector provided to the given length or 1.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`vector` (`Vector2`)  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The vector to normalize  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`length` (`number`) (default `1`)  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The new length of the vector or 1  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns:  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`normal` (`Vector2`): The normalized vector2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`length` (`float`): The length of the vector2
 
 ---

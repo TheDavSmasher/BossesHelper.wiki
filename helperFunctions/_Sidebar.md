@@ -39,7 +39,7 @@
 - [helpers.keepXSpeedDuring (time)](Bosser-Helper-‐-Lua-Helper-Functions#helperskeepxspeedduring-time)
 - [helpers.keepYSpeedDuring (time)](Bosser-Helper-‐-Lua-Helper-Functions#helperskeepyspeedduring-time)
 - [helpers.keepSpeedDuring (time)](Bosser-Helper-‐-Lua-Helper-Functions#helperskeepspeedduring-time)
-- [helpers.positionTween (target, time[, easer=nil[, invert=false]])](Bosser-Helper-‐-Lua-Helper-Functions#helperspositiontween-target-time-easernil-invertfalse)
+- [helpers.positionTween (target, time[, treatNaive[, stopOnCollide[, easer=nil[, invert=false]]]])](Bosser-Helper-‐-Lua-Helper-Functions#helperspositiontween-target-time-treatnaive-stoponcollide-easernil-invertfalse)
 - [helpers.speedXTween (start, target, time[, easer=nil[, invert=false]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersspeedxtween-start-target-time-easernil-invertfalse)
 - [helpers.speedYTween (start, target, time[, easer=nil[, invert=false]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersspeedytween-start-target-time-easernil-invertfalse)
 - [helpers.speedTween (xStart, xTarget, yStart, yTarget, time[, easer=nil[, invert=false]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersspeedtween-xstart-xtarget-ystart-ytarget-time-easernil-invertfalse)
@@ -57,6 +57,7 @@
 - [helpers.resetHitCooldown ()](Bosser-Helper-‐-Lua-Helper-Functions#helpersresethitcooldown-)
 - [helpers.changeBaseHitboxTo (tag)](Bosser-Helper-‐-Lua-Helper-Functions#helperschangebasehitboxto-tag)
 - [helpers.changeHurtboxTo (tag)](Bosser-Helper-‐-Lua-Helper-Functions#helperschangehurtboxto-tag)
+- [helpers.changeKillColliderTo (tag)](Bosser-Helper-‐-Lua-Helper-Functions#helperschangekillcolliderto-tag)
 - [helpers.changeBounceboxTo (tag)](Bosser-Helper-‐-Lua-Helper-Functions#helperschangebounceboxto-tag)
 - [helpers.changeTargetTo (tag)](Bosser-Helper-‐-Lua-Helper-Functions#helperschangetargetto-tag)
 - [helpers.getHitbox (width, height[, x=0[, y=0]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgethitbox-width-height-x0-y0)
@@ -66,13 +67,17 @@
 ## [Boss Components and Entities](Bosser-Helper-‐-Lua-Helper-Functions#boss-components-and-entities)
 
 - [helpers.addComponentToBoss (component)](Bosser-Helper-‐-Lua-Helper-Functions#helpersaddcomponenttoboss-component)
-- [helpers.addConstantBackgroundCoroutine (func, ...)](Bosser-Helper-‐-Lua-Helper-Functions#helpersaddconstantbackgroundcoroutine-func-)
 - [helpers.getEntityChecker (checker[, func=helpers.destroyEntity[, state=true[, remove=true]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentitychecker-checker-funchelpersdestroyentity-statetrue-removetrue)
 - [helpers.getEntityTimer (timer[, func=helpers.destroyEntity])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentitytimer-timer-funchelpersdestroyentity)
 - [helpers.getEntityFlagger (flag[, func=helpers.destroyEntity[, state=true[, resetFlag=true]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentityflagger-flag-funchelpersdestroyentity-statetrue-resetflagtrue)
 - [helpers.getEntityChain (entity[, startChained=true[, remove=false]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentitychain-entity-startchainedtrue-removefalse)
-- [helpers.getNewBasicAttackEntity (position, hitboxes, spriteName[, startCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
-- [helpers.getNewBasicAttackActor (position, hitboxes, spriteName[, gravMult=1[, maxFall=90[, startCollidable=true[, startSolidCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+- [helpers.funcToIEnumerator (func)](Bosser-Helper-‐-Lua-Helper-Functions#helpersfunctoienumerator-func)
+- [helpers.getLuaCoroutine (func)](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetluacoroutine-func)
+- [helpers.getEntityCollider (entityType, func[, collider])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentitycollider-entitytype-func-collider)
+- [helpers.getEntityColliderByComponent (entityType, func[, collider])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetentitycolliderbycomponent-entitytype-func-collider)
+- [helpers.getNewBasicAttackEntity (position, hitboxes[, spriteName[, startCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackentity-position-hitboxes-spritename-startcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+- [helpers.getNewBasicAttackActor (position, hitboxes[, spriteName[, gravMult=1[, maxFall=90[, startCollidable=true[, startSolidCollidable=true[, funcOnPlayer=killPlayer[, xScale=1[, yScale=1]]]]]]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewbasicattackactor-position-hitboxes-spritename-gravmult1-maxfall90-startcollidabletrue-startsolidcollidabletrue-funconplayerkillplayer-xscale1-yscale1)
+- [helpers.addConstantBackgroundCoroutine (func, ...)](Bosser-Helper-‐-Lua-Helper-Functions#helpersaddconstantbackgroundcoroutine-func-)
 
 ## [Component Retreival](Bosser-Helper-‐-Lua-Helper-Functions#component-retreival)
 
@@ -91,20 +96,27 @@
 - [helpers.getPlayerHealth ()](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetplayerhealth-)
 - [helpers.giveInvincibleFrames (time)](Bosser-Helper-‐-Lua-Helper-Functions#helpersgiveinvincibleframes-time)
 
+## [Delegates](Bosser-Helper-‐-Lua-Helper-Functions#delegates)
+
+- [helpers.funcToEaser (func)](Bosser-Helper-‐-Lua-Helper-Functions#helpersfunctoeaser-func)
+- [helpers.funcToCollision (func)](Bosser-Helper-‐-Lua-Helper-Functions#helpersfunctocollision-func)
+- [helpers.funcToDashCollision (func)](Bosser-Helper-‐-Lua-Helper-Functions#helpersfunctodashcollision-func)
+
 ## [Misc. Functions](Bosser-Helper-‐-Lua-Helper-Functions#misc-functions)
 
 - [helpers.sayExt (dialog, ...)](Bosser-Helper-‐-Lua-Helper-Functions#helperssayext-dialog-)
 - [helpers.addSoundTo (event, entity)](Bosser-Helper-‐-Lua-Helper-Functions#helpersaddsoundto-event-entity)
 - [helpers.addSoundToBoss (event)](Bosser-Helper-‐-Lua-Helper-Functions#helpersaddsoundtoboss-event)
+- [helpers.normalize (vector[, length=1])](Bosser-Helper-‐-Lua-Helper-Functions#helpersnormalize-vector-length1)
 - [helpers.getNewEntityData (position[, width=0[, height=0[, id=1000]]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetnewentitydata-position-width0-height0-id1000)
 - [helpers.setEntityDataAttributes (entityData, attributes)](Bosser-Helper-‐-Lua-Helper-Functions#helperssetentitydataattributes-entitydata-attributes)
 - [helpers.storeObjectInBoss (key, object)](Bosser-Helper-‐-Lua-Helper-Functions#helpersstoreobjectinboss-key-object)
 - [helpers.getStoredObjectFromBoss (key)](Bosser-Helper-‐-Lua-Helper-Functions#helpersgetstoredobjectfromboss-key)
 - [helpers.deleteStoredObjectFromBoss (key)](Bosser-Helper-‐-Lua-Helper-Functions#helpersdeletestoredobjectfromboss-key)
 - [helpers.doMethodAfterDelay (func, delay)](Bosser-Helper-‐-Lua-Helper-Functions#helpersdomethodafterdelay-func-delay)
+- [helpers.waitWhile (predicate)](Bosser-Helper-‐-Lua-Helper-Functions#helperswaitwhile-predicate)
 - [helpers.getEaserByName ([name[, invert]])](Bosser-Helper-‐-Lua-Helper-Functions#helpersgeteaserbyname-name-invert)
 
 ## [Deprecated](Bosser-Helper-‐-Lua-Helper-Functions#deprecated)
 
 - [helpers.v2L (vector)](Bosser-Helper-‐-Lua-Helper-Functions#helpersv2l-vector)
-- [helpers.normalize (vector[, length=1])](Bosser-Helper-‐-Lua-Helper-Functions#helpersnormalize-vector-length1)
