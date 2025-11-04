@@ -54,10 +54,10 @@ To separate the instance and static parts of a class, one "class" for each is pr
     - `Ctrl + Shift + P`
     - Click the top search bar, then input a `>`.
 3. Select the `Lua: Open Addon Manager ...` command.
-    ![Command Pallette](/tutorial/setup/Setup_Command.png)
+    ![Command Pallette](tutorial/setup/Setup_Command.png)
 4. With the Addon Manager open, search for `Celeste - Dav's Bosses Helper: Lua Addon`.
 5. Click `Enable`.
-    ![LLS Addon Manager](/tutorial/setup/Setup_Addon.png)
+    ![LLS Addon Manager](tutorial/setup/Setup_Addon.png)
 
 The addon will now be enabled for the workspace folder that was open. It will also create a `.vscode` folder with a `settings.json` file in the folder open/selected. This is what tells VSCode to enable specific addons for a given workspace, which in this case is what will provide the addon's utility to your development environment.
 
@@ -68,6 +68,6 @@ Once the addon is enabled for your workspace, any global that comes from the hel
 Another thing that is useful to do is annotate mod imports to know what is being included. This is useful to create variables that shorthand static fields or methods without having to directly provide the entire namespace of the class each time.
 
 Example:
-![Giving a require a module annotation](/tutorial/setup/Setup_Module.png)
+![Giving a require a module annotation](tutorial/setup/Setup_Module.png)
 
 It can also be useful to annotate methods created for reuse to use them closer to how coding it in C# would look like.
